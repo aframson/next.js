@@ -39,3 +39,4 @@ test-timings.json
 # Vercel
 .vercel
 .now
+config.bat
